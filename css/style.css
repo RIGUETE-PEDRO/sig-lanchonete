@@ -54,7 +54,15 @@ input{
     border: none;
     align-items: center;
     padding: 0.5em;
-    color: rgb(255, 255, 255);
+    color: #fff;
+    width: 90%;
+    padding: 0.6em 0.5em;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.03);
+    caret-color: #fff;
+    letter-spacing: 0.02em;
+    transition: border-color .2s ease, box-shadow .2s ease;
+    font-family: "Quicksand", sans-serif;
     appearance: none;
     font-size: 2em;
     border-bottom: 1px solid black; 
@@ -106,4 +114,19 @@ input::placeholder{
     background-color: rgb(216, 5, 5);
     box-shadow: none;
     transition: 1s;
+}
+
+.formCadastro{
+    width: 500px;
+    height: 800px;
+    border: 1px solid black;
+    color: aliceblue;
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(20px);
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
 }
